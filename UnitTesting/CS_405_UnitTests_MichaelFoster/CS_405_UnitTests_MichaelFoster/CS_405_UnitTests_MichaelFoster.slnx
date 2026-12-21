@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CS_405_UnitTests_MichaelFoster/CS_405_UnitTests_MichaelFoster.vcxproj" Id="af6e8cc4-e0c0-4faf-9036-741c190bcf79" />
+</Solution>

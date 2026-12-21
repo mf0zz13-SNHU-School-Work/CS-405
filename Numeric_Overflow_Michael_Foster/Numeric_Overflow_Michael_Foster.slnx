@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Numeric_Overflow_Michael_Foster/Numeric_Overflow_Michael_Foster.vcxproj" Id="62646e53-67c1-4d27-b4d2-5f6b03a85024" />
+</Solution>

@@ -1,0 +1,52 @@
+# Visual Studio IDE state (per-machine, regenerated on open)
+.vs/
+*.suo
+*.wsuo
+*.user
+*.sqlite
+*.VC.db
+*.vsidx
+*.ipch
+ipch/
+CppProperties.json
+
+# Build output
+x64/
+x86/
+Debug/
+Release/
+[Bb]in/
+[Oo]bj/
+*.obj
+*.o
+*.ilk
+*.pdb
+*.idb
+*.pch
+*.exe
+*.dll
+*.lib
+*.exp
+*.recipe
+*.tlog
+*.lastbuildstate
+*.Up2Date
+*.log
+*.dt.d.json
+*.dt.module.json
+*.dt.module.json.command
+*.FileListAbsolute.txt
+
+# Visual Studio intermediate build folders (e.g. "CS 405 M.908729EE")
+CS 405 M.????????/
+
+# Restored by NuGet from packages.config
+packages/
+
+# Zip archives of the project folders (duplicates; one exceeds GitHub's 100 MB limit)
+*.zip
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
